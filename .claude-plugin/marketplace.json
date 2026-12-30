@@ -1,0 +1,11 @@
+{
+  "name": "coldproof",
+  "owner": { "name": "Cold Proof", "url": "https://coldproofaudits.com" },
+  "plugins": [
+    {
+      "name": "coldcheck",
+      "source": "./",
+      "description": "Free crypto audit tool. A quick cold check on your smart contracts, with any AI you like."
+    }
+  ]
+}

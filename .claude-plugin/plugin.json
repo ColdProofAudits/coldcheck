@@ -1,0 +1,8 @@
+{
+  "name": "coldcheck",
+  "version": "1.0.0",
+  "description": "Free crypto audit tool. A quick cold check on your smart contracts, with any AI you like.",
+  "author": { "name": "Cold Proof", "url": "https://coldproofaudits.com" },
+  "homepage": "https://github.com/ColdProofAudits/coldcheck",
+  "license": "MIT"
+}
