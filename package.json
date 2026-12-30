@@ -1,0 +1,12 @@
+{
+  "name": "coldcheck",
+  "version": "1.0.0",
+  "description": "Free crypto audit tool. A quick cold check on your smart contracts, with any AI you like.",
+  "type": "module",
+  "bin": { "coldcheck": "coldcheck.mjs" },
+  "files": ["coldcheck.mjs", "report.mjs", "report", "SECURITY-TEMPLATE.md", "ELYSIUM.md", "skills"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "license": "MIT",
+  "homepage": "https://coldproofaudits.com"
+}
