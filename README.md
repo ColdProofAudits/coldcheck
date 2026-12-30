@@ -2,7 +2,7 @@
 
 # coldcheck
 
-A free crypto audit tool. Quick cold check on your smart contracts, with any AI you like.
+A free crypto audit tool for smart contract security. Quick cold check on your contracts, with any AI you like.
 
 It works with ChatGPT, Claude, Gemini, Grok, or a model running on your own machine. You get a PDF report: the worst things first, each with a fix, and 23 questions about your code answered with the file and line.
 
@@ -10,7 +10,7 @@ It works with ChatGPT, Claude, Gemini, Grok, or a model running on your own mach
 
 That's a [real one](example/COLD-CHECK.pdf), run on [a demo vault](example/src/DemoVault.sol) with mistakes planted in it.
 
-Solidity, Vyper and Solana. No sign-up, and nothing gets sent to us.
+For Solidity, Vyper and Solana smart contracts: DeFi, tokens, vaults, anything on-chain. No sign-up, and nothing gets sent to us.
 
 ## Run it with any AI
 
